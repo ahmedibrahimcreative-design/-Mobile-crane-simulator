@@ -1,0 +1,7 @@
+{
+  "buildCommand": "cd client && npm run build",
+  "outputDirectory": "dist/public",
+  "installCommand": "npm install --legacy-peer-deps",
+  "framework": null
+}
+
